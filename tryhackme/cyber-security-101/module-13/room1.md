@@ -1,6 +1,6 @@
-# Module : Build Your Cyber Security Career
+# Module-13 : Build Your Cyber Security Career
 
-## Room-3 : Security Principles
+## Room-1 : Security Principles
 
 ***
 
