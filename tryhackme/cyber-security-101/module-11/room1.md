@@ -1,4 +1,4 @@
-# Module-11 : Security Information and Event Management (SIEM)
+# Module-11 : Security Solutions
 
 ## Room-1 : Introduction to SIEM
 
