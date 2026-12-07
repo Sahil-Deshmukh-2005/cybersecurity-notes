@@ -1,6 +1,6 @@
 # Module-9 : Defensive Security
 
-## Room-1 : SOC Fundamentals
+## Room-2 : SOC Fundamentals
 
 ***
 
